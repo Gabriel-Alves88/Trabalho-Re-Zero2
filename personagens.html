@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personagens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="background">
+    <div id="imgCenter">
+        <img src="Outros/reze ero logo.jpg">
+    </div>
+    <div id="barra">
+        <nav>
+            <a href="index.html">Início |</a></li>
+            <a href="arcos.html">Arcos |</a></li>
+            <a href="personagens.html">Personagens |</a></li>
+            <a href="Jogos.html">Jogos | </a></li>
+            <a href="Formulario.html"> Formulário</a>
+        </nav>
+    </div>
+    <div>
+        <h1 id="h1" >Personagens</h1>
+    <p id="alignCenter">No mundo de re:zero há uma infinidade de personagens de grupos diferentes e será mostrado os principais até em volta do arco 5 aqui (nem todos até esse momento da história)</p>
+    </div>
+    <hr>
+
+        <h1>Personagens</h2>
+        
+    <div class="carrossel">
+        <button class="seta esquerda" onclick="trocar(-1)">&#8592;</button>
+        <img id="imagem-carrossel" src="Outros/EmiliaCamp.webp" >
+        
+        <div class="info">
+            <h2 id="titulo-carrossel">Personagens</h2>
+            <p id="descricao-carrossel"> 
+                Alguns personagens de re:zero
+            </p>
+        </div>
+        <button class="seta direita" onclick="trocar(1)">&#8594;</button>
+    </div>
+    <script>
+         const Persons = [
+            {
+                titulo: "Subaru Natsuki",
+                descricao: "Ele é um ex-hikikomori que foi transportado para Lugunica por meios desconhecidos, recebendo a Autoridade que ele chama de Retorno pela Morte",
+                img: "Personagens/Subaru png.webp",
+            },
+            {
+                titulo: "Emilia",
+                descricao: " é a heroína principal e deuteragonista da série Re:Zero kara Hajimeru Isekai Seikatsu . Ela é uma meio-elfa e candidata a se tornar a 42ª monarca do Reino Dragão de Lugunica na Seleção Real ",
+                img: "Personagens/Emili Season1.webp",
+            },
+            {
+                titulo: "Puck",
+                descricao: "é um espírito artificial criado por Echidna com quem Emilia tinha um contrato anterior. Ele é contado entre os Quatro Grandes Espíritos como a Besta do Fim .",
+                img: "Personagens/puck.png.webp",
+            },
+            {
+                titulo: "Roswaal",
+                descricao: "é o senhor da Mansão Roswaal e do Domínio Mathers, o atual chefe da Casa Mathers , o Mago Chefe da Corte do Reino Dragão de Lugunica e o marquês dos territórios ocidentais do Reino.",
+                img: "Personagens/roswaal png.webp",
+            },
+            {
+                titulo: "Ram",
+                descricao: "é a irmã gêmea mais velha de Rem e uma das criadas que trabalham para Margrave Roswaal L. Mathers .",
+                img: "Personagens/ram png.webp",
+            },
+            {
+                titulo: "Rem",
+                descricao: "é uma criada a serviço do Marquês Roswaal L. Mathers, juntamente com sua irmã, Ram  .",
+                img: "Personagens/Rem png.webp",
+            },
+            {
+                titulo: "Beatrice",
+                descricao: "é membro do Acampamento Emilia e antiga zeladora da Biblioteca Proibida na antiga Mansão Roswaal.",
+                img: "Personagens/Beatrice png.webp",
+            },
+            {
+                titulo: "Otto Suwen",
+                descricao: "ex-comerciante e atual oficial de assuntos internos do Acampamento Emilia .",
+                img: "Personagens/otto png.webp",
+            },
+            {
+                titulo: "Garfiel Tinzel",
+                descricao: "meio-irmão mais novo de Frederica Baumann , o antigo guardião do Santuário e o atual oficial militar do Acampamento Emília.",
+                img: "Personagens/garfiel png.webp",
+            },
+            {
+                titulo: "Crusch Karsten",
+                descricao: "é a Matriarca da Casa Karsten e candidata a 42ª monarca de Lugunica.",
+                img: "Personagens/Crusch_Karsten.webp",
+            },
+            {
+                titulo: "Wilhelm van Astrea",
+                descricao: "é membro do Crusch Camp e era marido de Theresia van Astrea.",
+                img: "Personagens/wihelm.webp",
+            },
+            {
+                titulo: "Felix Argyle",
+                descricao: "comumente conhecido como Ferris, é o cavaleiro de Crusch Karsten , membro de seu acampamento e da Guarda Real.",
+                img: "Personagens/Felix_Argyle.webp",
+            },
+            {
+                titulo: "Priscila Barielle",
+                descricao: " é uma princesa imperial exilada do Império Sagrado Vollachia , Matriarca da Casa Barielle e candidata a 42ª monarca de Lugunica . ",
+                img: "Personagens/Priscilla_Barielle png.webp",
+            },
+            {
+                titulo: "Aldebaran",
+                descricao: " comumente conhecido como Al (アル), é um ex-membro do Acampamento Priscilla que interpretou o cavaleiro de Priscilla Barielle . ",
+                img: "Personagens/Aldebaran png.webp",
+            },
+            {
+                titulo: "Anastasia Hoshin",
+                descricao: "é a presidente da Companhia Hoshin, sediada nas Cidades-Estados de Kararagi, e candidata a 42ª monarca de Lugunica . ",
+                img: "Personagens/Anastasia png.webp",
+            },
+            {
+                titulo: "Julius Juukulius",
+                descricao: "é o cavaleiro de Anastasia Hoshin e membro da Guarda Real . ",
+                img: "Personagens/Julius png.webp",
+            },
+            {
+                titulo: "Ricardo Welkin",
+                descricao: " é um membro do Acampamento Anastasia e capitão do grupo mercenário conhecido como Presa de Ferro .",
+                img: "Personagens/Ricardo png.webp",
+            },
+            {
+                titulo: "Mimi Pearlbaton",
+                descricao: "é uma das seguidoras de Anastasia Hoshin e uma das três vice-capitãs do grupo mercenár~~io conhecido como Presa de Ferro. ",
+                img: "Personagens/Mimi png.webp",
+            },
+            {
+                titulo: "Felt",
+                descricao: "é uma ex-ladra e candidata a se tornar a 42ª monarca de Lugunica . ",
+                img: "Personagens/Felt png.webp",
+            },
+            {
+                titulo: "Reinhard van Astrea",
+                descricao: " atual Santo da Espada, o ser mais forte do Reino de Lugunica , membro da Guarda Real e cavaleiro de Felt .",
+                img: "Personagens/Reinhard_png.webp",
+            },
+            {
+                titulo: "Valga Cromwell",
+                descricao: "comumente conhecido como Velho Rom (ロム爺), é um membro do Acampamento Felt e antigo dono da Casa de Saque.  ",
+                img: "Personagens/Rom_png.webp",
+            },
+            {
+                titulo: "Petelgeuse Romanée-Conti",
+                descricao: "foi um Arcebispo do Pecado do Culto das Bruxas , representando a Preguiça .  ",
+                img: "Personagens/Petelgeuse_png.webp",
+            },
+            {
+                titulo: "Regulus Corneas",
+                descricao: "foi um Arcebispo do Pecado do Culto das Bruxas , representando a Ganância . ",
+                img: "Personagens/Regulus_Corneas_png.webp",
+            },
+            {
+                titulo: "Sirius Romanée-Conti",
+                descricao: "é um Arcebispo do Pecado do Culto das Bruxas , representando a Ira .  ",
+                img: "Personagens/Sirius_png.webp",
+            },
+            {
+                titulo: "Capella Emerada Lugunica",
+                descricao: " é uma Arcebispa do Pecado do Culto das Bruxas , representando a Luxúria . ",
+                img: "Personagens/Capella_Emerada_png.webp",
+            },
+            {
+                titulo: "Rui Arneb",
+                descricao: "é uma Arcebispa do Pecado do Culto das Bruxas , representando o aspecto da Saciação da Gula . ",
+                img: "Personagens/Rui_Arneb_png-removebg-preview.png",
+            },
+            
+         ];
+         let indice = 0;
+
+         function trocar(direcao) {
+         indice += direcao;
+         if (indice < 0) indice = Persons.length - 1;
+         if (indice >= Persons.length) indice = 0;
+
+        document.getElementById("imagem-carrossel").src = Persons[indice].img;
+        document.getElementById("titulo-carrossel").innerText = Persons[indice].titulo;
+        document.getElementById("descricao-carrossel").innerText = Persons[indice].descricao;
+  }
+    </script>
+    <h1>Acampamentos / Grupos- Re:Zero</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Acampamento</th>
+                <th>Personagens</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Acampamento da Emilia</td>
+                <td>Subaru Natsuki, Emilia, Puck, Roswaal, Ram, Rem, Beatrice, Otto, Garfiel</td>
+            </tr>
+            <tr>
+                <td>Acampamento da Crusch</td>
+                <td>Crusch Karsten, Wilhelm, Felix</td>
+            </tr>
+            <tr>
+                <td>Acampamento da Priscila</td>
+                <td>Priscilla Barielle, Aldebaran</td>
+            </tr>
+            <tr>
+                <td>Acampamento da Anastasia</td>
+                <td>Anastasia, Julius, Ricardo, Mimi</td>
+            </tr>
+            <tr>
+                <td>Acampamento da Felt</td>
+                <td>Felt, Reinhard Van Astrea, Rom</td>
+            </tr>
+            <tr>
+                <td>Arcebispo do Pecado</td>
+                <td>Petelgeuse, Regulus, Sirius, Capella, Rui Arneb</td>
+            </tr>
+        </tbody>
+    </table>
+    
+</body>
+</html>

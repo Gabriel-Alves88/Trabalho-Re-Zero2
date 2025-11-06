@@ -1,0 +1,122 @@
+#barra{
+    list-style-type: none;
+    padding: 15px;
+    background-color: #ddfaf5;
+    display: flex;
+    font-size: larger;
+    
+}
+#background{
+    background-color: rgb(0, 0, 0);
+    color: #ddfaf5;
+}
+
+#h1{
+    font-style: inherit;
+    text-align: center;
+}
+#alignCenter{
+  text-align: center;
+}
+#imgCenter{
+  text-align: center;
+}
+#imgHeight{
+  height: 350px;
+}
+#imgWidth{
+  width: 350px;
+  
+}
+th {
+  background-color: #ddfaf5;
+  color: rgb(0, 0, 0);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+th, td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+button {
+  background-color: #ddfaf5;
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+input[type="radio"], select {
+  margin: 12px 0;
+}
+label {
+  font-size: 16px;
+  margin-bottom: 8px;
+  display: block;
+}
+form {
+  background: rgb(0, 0, 0);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+  width: 300px;
+  text-align: center;
+}
+.carrossel {
+  width: 500px; 
+  margin: 30px auto;
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  text-align: center;
+  position: relative;
+}
+
+.carrossel img {
+  width: 250px;
+  height: auto;
+  border-radius: 6px;
+}
+
+.carrossel .info {
+  margin-top: 15px;
+  color: white;
+}
+
+.carrossel .info h2 {
+  color: goldenrod;
+  margin-bottom: 10px;
+}
+
+.carrossel .info p {
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: justify;
+  max-height: 120px; 
+  overflow-y: auto; /* adiciona scroll se o texto for muito longo */
+  padding-right: 5px;
+}
+
+.carrossel .seta {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.carrossel .seta.esquerda { left: 5px; }
+.carrossel .seta.direita { right: 5px; }
+.carrossel .seta.esquerda2 { left: 5px; }
+.carrossel .seta.direita2 { right: 5px; }
+
+
